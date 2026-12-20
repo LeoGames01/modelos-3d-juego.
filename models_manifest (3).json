@@ -1,0 +1,1234 @@
+{
+  "version": 1.9,
+  "updatedAt": "2026-12-20T06:33:18.690Z",
+  "models": {
+    "player": "./leopro.glb",
+    "npcs": {
+      "ally_chispa": "./chispa.glb",
+      "npc_mateo": "./peedonsjeconanimacionew.glb",
+      "intro_medic": "./doctora2.glb",
+      "intro_patient": null,
+      "intro_medic_zombie": null,
+      "intro_patient_zombie": null,
+      "raider_zombie": null,
+      "corpse_starter": "./zombiemochila1.glb",
+      "corpse_plaza": "./zombiemochila2.glb"
+    },
+    "customCharacters": [
+      {
+        "id": "remote_char_1",
+        "name": "doctora1.glb",
+        "url": "./doctora1.glb",
+        "role": "medic"
+      },
+      {
+        "id": "remote_char_2",
+        "name": "doctora1zombie.glb",
+        "url": "./doctora1zombie.glb",
+        "role": "intro_medic_zombie"
+      }
+    ],
+    "zombies": [
+      {
+        "id": "remote_zombie_1",
+        "name": "zombiegordopus.glb",
+        "url": "./zombiegordopus.glb",
+        "targetKind": "spitter",
+        "spawnCount": 1
+      },
+      {
+        "id": "remote_zombie_3",
+        "name": "gendarme.glb",
+        "url": "./gendarme.glb",
+        "targetKind": "gendarme",
+        "spawnCount": 9
+      },
+      {
+        "id": "remote_zombie_4",
+        "name": "gendarmeequipado.glb",
+        "url": "./gendarmeequipado.glb",
+        "targetKind": "gendarme_heavy",
+        "spawnCount": 4
+      },
+      {
+        "id": "remote_zombie_6",
+        "name": "zombiegoedobarza.glb",
+        "url": "./zombiegoedobarza.glb",
+        "targetKind": "brute",
+        "spawnCount": 1
+      },
+      {
+        "id": "remote_zombie_5",
+        "name": "zombierunner.glb",
+        "url": "./zombierunner.glb",
+        "targetKind": "runner",
+        "spawnCount": 1
+      },
+      {
+        "id": "remote_zombie_7",
+        "name": "zombieriber.glb",
+        "url": "./zombieriber.glb",
+        "targetKind": "stalker",
+        "spawnCount": 1
+      },
+      {
+        "id": "remote_zombie_2",
+        "name": "policía.glb",
+        "url": "./policía.glb",
+        "targetKind": "police",
+        "spawnCount": 8
+      },
+      {
+        "id": "remote_zombie_8",
+        "name": "zombieconanimaciones.glb",
+        "url": "./zombieconanimaciones.glb",
+        "targetKind": "stalker",
+        "spawnCount": 4
+      },
+      {
+        "id": "remote_zombie_9",
+        "name": "zombiecaminate.glb",
+        "url": "./zombiecaminate.glb",
+        "targetKind": "biter",
+        "spawnCount": 4
+      }
+    ],
+    "raiders": [
+      {
+        "id": "remote_raider_3",
+        "name": "saqueador1.glb",
+        "url": "./saqueador1.glb",
+        "role": "francotirador",
+        "spawnCount": 3,
+        "zombieKind": "stalker"
+      }
+    ],
+    "weapons": {
+      "rifle": "./fusil.glb",
+      "pistol": "./rebolver.glb"
+    },
+    "equipment": {
+      "helmet": "./casco.glb",
+      "vest": "./chaleco.glb",
+      "bow": "./arco.glb",
+      "arrow": "./flecha.glb",
+      "stick": "./palo.glb",
+      "baton": null,
+      "shiv": null
+    },
+    "objectOverrides": {
+      "obelisco": "./obelisco.glb",
+      "campfire": "./rusted barrel 3d model.glb",
+      "loot_molotov": "./molotov.glb",
+      "loot_backpack": "./mochila2.glb",
+      "bus": "./linea60.glb",
+      "burnt_bus": "./linea60.glb",
+      "ba_monument": "./letrasBA.glb",
+      "metrobus_station": "./metrobus.glb",
+      "car_taxi": "./taxi.glb",
+      "car_piled": "./autoblanco.glb",
+      "car_wreck": "./autogris.glb",
+      "car_sedan": "./autogris.glb",
+      "loot_bottle": "./botella.glb",
+      "crate_sunstone": "./bidondenafta.glb",
+      "loot_brick": "./ladrillo.glb",
+      "crate_timber": "./cajadesuministros.glb",
+      "loot_nail_bomb": "./granadadeclavos.glb",
+      "loot_can": "./lata.glb",
+      "loot_food": "./rasion.glb",
+      "loot_fal_ammo": "./cargadordefal.glb",
+      "loot_pistol_ammo": "./municiónrevolver.glb",
+      "loot_ember": "./braza.glb",
+      "loot_bandage": "./vendaje.glb",
+      "concrete_barrier": "./barrera de concreto.glb",
+      "loot_wood": "./leña.glb"
+    }
+  },
+  "audios": {
+    "intro_0": null,
+    "intro_1": null,
+    "intro_2": null,
+    "subte_wake": null,
+    "subte_ambush": null,
+    "radio_chispa_broadcast": null,
+    "radio_chispa_call": null,
+    "radio_chispa_repeat": null,
+    "radio_ricki_yes": null,
+    "radio_ricki_no": null,
+    "exterior_exit_accepted": null,
+    "exterior_exit_declined": null,
+    "ally_rescue_0": null,
+    "ally_rescue_1": null,
+    "ally_rescue_2": null
+  },
+  "attachmentTransforms": {
+    "player": {
+      "helmet": {
+        "scale": 1,
+        "scaleX": 1.24,
+        "scaleY": 1.14,
+        "scaleZ": 0.94,
+        "posX": 0,
+        "posY": -0.052,
+        "posZ": 0.024,
+        "rotX": 20.1,
+        "rotY": -0.9,
+        "rotZ": 0.1
+      },
+      "vest": {
+        "scale": 1,
+        "scaleX": 1.43,
+        "scaleY": 1.29,
+        "scaleZ": 1.25,
+        "posX": -0.04,
+        "posY": 0.128,
+        "posZ": 0.02,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "backpack": {
+        "scale": 1,
+        "scaleX": 2.24,
+        "scaleY": 1.7,
+        "scaleZ": 2.44,
+        "posX": 0.002,
+        "posY": 0.136,
+        "posZ": -0.251,
+        "rotX": -180,
+        "rotY": 0.4,
+        "rotZ": -180
+      },
+      "rifle": {
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1,
+        "posX": 0,
+        "posY": -0.032,
+        "posZ": -0.064,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "pistol": {
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1,
+        "posX": 0,
+        "posY": -0.032,
+        "posZ": -0.013,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "bow": {
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1,
+        "posX": -0.089,
+        "posY": -0.039,
+        "posZ": -0.033,
+        "rotX": 0,
+        "rotY": -26.6,
+        "rotZ": 0
+      },
+      "arrow": {
+        "scale": 0.82,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1,
+        "posX": 0.184,
+        "posY": -0.018,
+        "posZ": 0.588,
+        "rotX": -177.8,
+        "rotY": -39.5,
+        "rotZ": -171.8
+      },
+      "shiv": {
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1,
+        "posX": 0,
+        "posY": 0,
+        "posZ": 0.022,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "stick": {
+        "scale": 1,
+        "scaleX": 0.71,
+        "scaleY": 0.78,
+        "scaleZ": 1,
+        "posX": 0,
+        "posY": -0.009,
+        "posZ": 0.042,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "baton": {
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1,
+        "posX": 0,
+        "posY": 0,
+        "posZ": 0.036,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "molotov": {
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 0.69,
+        "posX": 0,
+        "posY": 0,
+        "posZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "nail_bomb": {
+        "scale": 1,
+        "scaleX": 0.64,
+        "scaleY": 0.77,
+        "scaleZ": 0.54,
+        "posX": 0.024,
+        "posY": 0,
+        "posZ": 0.032,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "grenade": {
+        "scale": 1,
+        "scaleX": 0.68,
+        "scaleY": 0.64,
+        "scaleZ": 0.69,
+        "posX": 0.02,
+        "posY": 0,
+        "posZ": 0.031,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "bottle": {
+        "scale": 1,
+        "scaleX": 0.7,
+        "scaleY": 1,
+        "scaleZ": 0.69,
+        "posX": 0,
+        "posY": 0.105,
+        "posZ": 0.032,
+        "rotX": -162.7,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "can": {
+        "scale": 0.86,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1,
+        "posX": 0,
+        "posY": 0,
+        "posZ": 0.043,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "brick": {
+        "scale": 1,
+        "scaleX": 0.83,
+        "scaleY": 0.65,
+        "scaleZ": 1.03,
+        "posX": 0.018,
+        "posY": 0.023,
+        "posZ": 0.029,
+        "rotX": 91.4,
+        "rotY": -38.5,
+        "rotZ": -179.1
+      },
+      "rock": {
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1,
+        "posX": 0,
+        "posY": 0,
+        "posZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "twig": {
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1,
+        "posX": 0,
+        "posY": 0,
+        "posZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      }
+    },
+    "zombie": {
+      "helmet": {
+        "scale": 1,
+        "scaleX": 1.24,
+        "scaleY": 1.14,
+        "scaleZ": 0.94,
+        "posX": 0,
+        "posY": -0.052,
+        "posZ": 0.024,
+        "rotX": 20.1,
+        "rotY": -0.9,
+        "rotZ": 0.1
+      },
+      "vest": {
+        "scale": 1,
+        "scaleX": 1.43,
+        "scaleY": 1.29,
+        "scaleZ": 1.25,
+        "posX": -0.04,
+        "posY": 0.128,
+        "posZ": 0.02,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "rifle": {
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1,
+        "posX": 0,
+        "posY": 0,
+        "posZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "pistol": {
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1,
+        "posX": 0,
+        "posY": 0,
+        "posZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "baton": {
+        "scale": 1,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1,
+        "posX": 0,
+        "posY": 0,
+        "posZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      }
+    },
+    "entities": {
+      "npc:chispa": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 2.24,
+          "scaleY": 1.7,
+          "scaleZ": 2.44,
+          "posX": 0.002,
+          "posY": 0.136,
+          "posZ": -0.251,
+          "rotX": -180,
+          "rotY": 0.4,
+          "rotZ": -180
+        }
+      },
+      "npc:mateo": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 2.24,
+          "scaleY": 1.7,
+          "scaleZ": 2.44,
+          "posX": 0.002,
+          "posY": 0.136,
+          "posZ": -0.251,
+          "rotX": -180,
+          "rotY": 0.4,
+          "rotZ": -180
+        }
+      },
+      "npc:intro_medic": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 2.24,
+          "scaleY": 1.7,
+          "scaleZ": 2.44,
+          "posX": 0.002,
+          "posY": 0.136,
+          "posZ": -0.251,
+          "rotX": -180,
+          "rotY": 0.4,
+          "rotZ": -180
+        }
+      },
+      "npc:intro_patient": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 2.24,
+          "scaleY": 1.7,
+          "scaleZ": 2.44,
+          "posX": 0.002,
+          "posY": 0.136,
+          "posZ": -0.251,
+          "rotX": -180,
+          "rotY": 0.4,
+          "rotZ": -180
+        }
+      },
+      "npc:corpse_starter": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 2.24,
+          "scaleY": 1.7,
+          "scaleZ": 2.44,
+          "posX": 0.002,
+          "posY": 0.136,
+          "posZ": -0.251,
+          "rotX": -180,
+          "rotY": 0.4,
+          "rotZ": -180
+        }
+      },
+      "npc:corpse_plaza": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 2.24,
+          "scaleY": 1.7,
+          "scaleZ": 2.44,
+          "posX": 0.002,
+          "posY": 0.136,
+          "posZ": -0.251,
+          "rotX": -180,
+          "rotY": 0.4,
+          "rotZ": -180
+        }
+      },
+      "npc:intro_medic_zombie": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1,
+          "posX": 0,
+          "posY": 0,
+          "posZ": 0,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        }
+      },
+      "npc:intro_patient_zombie": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1,
+          "posX": 0,
+          "posY": 0,
+          "posZ": 0,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        }
+      },
+      "npc:raider_zombie": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1,
+          "posX": 0,
+          "posY": 0,
+          "posZ": 0,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        }
+      },
+      "raider:remote_raider_3": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 2.24,
+          "scaleY": 1.7,
+          "scaleZ": 2.44,
+          "posX": 0.002,
+          "posY": 0.136,
+          "posZ": -0.251,
+          "rotX": -180,
+          "rotY": 0.4,
+          "rotZ": -180
+        }
+      },
+      "zombie:remote_zombie_1": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1,
+          "posX": 0,
+          "posY": 0,
+          "posZ": 0,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        }
+      },
+      "zombie:remote_zombie_3": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1,
+          "posX": 0,
+          "posY": 0,
+          "posZ": 0,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        }
+      },
+      "zombie:remote_zombie_4": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1,
+          "posX": 0,
+          "posY": 0,
+          "posZ": 0,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        }
+      },
+      "zombie:remote_zombie_6": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1,
+          "posX": 0,
+          "posY": 0,
+          "posZ": 0,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        }
+      },
+      "zombie:remote_zombie_5": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1,
+          "posX": 0,
+          "posY": 0,
+          "posZ": 0,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        }
+      },
+      "zombie:remote_zombie_7": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1,
+          "posX": 0,
+          "posY": 0,
+          "posZ": 0,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        }
+      },
+      "zombie:remote_zombie_2": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1,
+          "posX": 0,
+          "posY": 0,
+          "posZ": 0,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        }
+      },
+      "zombie:remote_zombie_8": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1,
+          "posX": 0,
+          "posY": 0,
+          "posZ": 0,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        }
+      },
+      "custom:remote_char_1": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 2.24,
+          "scaleY": 1.7,
+          "scaleZ": 2.44,
+          "posX": 0.002,
+          "posY": 0.136,
+          "posZ": -0.251,
+          "rotX": -180,
+          "rotY": 0.4,
+          "rotZ": -180
+        }
+      },
+      "custom:remote_char_2": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        },
+        "backpack": {
+          "scale": 1,
+          "scaleX": 2.24,
+          "scaleY": 1.7,
+          "scaleZ": 2.44,
+          "posX": 0.002,
+          "posY": 0.136,
+          "posZ": -0.251,
+          "rotX": -180,
+          "rotY": 0.4,
+          "rotZ": -180
+        }
+      },
+      "zombie:zombie_1797746808165_63qa8_0": {
+        "helmet": {
+          "scale": 1,
+          "scaleX": 1.24,
+          "scaleY": 1.14,
+          "scaleZ": 0.94,
+          "posX": 0,
+          "posY": -0.052,
+          "posZ": 0.024,
+          "rotX": 20.1,
+          "rotY": -0.9,
+          "rotZ": 0.1
+        },
+        "vest": {
+          "scale": 1,
+          "scaleX": 1.43,
+          "scaleY": 1.29,
+          "scaleZ": 1.25,
+          "posX": -0.04,
+          "posY": 0.128,
+          "posZ": 0.02,
+          "rotX": 0,
+          "rotY": 0,
+          "rotZ": 0
+        }
+      }
+    }
+  }
+}
